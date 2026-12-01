@@ -1,1 +1,196 @@
+* {
+    box-sizing: border-box;
+}
+p, h1, h2, h3 {
+    color: #2E2E2E;
+}
+p {
+    font-family: "Lato", sans-serif;
+    font-size: 18px;
+    line-height: 1.25;
+}
+h1, h2, h3, a {
+    font-family: "Poppins", sans-serif;
+}
+html {
+    background-color: #F5F1E8;
+}
+body {
+    padding: 0 16px;
+    margin: 0px auto;
+    max-width: 1500px;
+}
 
+/* ------------------------------------- HEADER CSS ---------------------------------------------- */
+
+header {
+    background-color: #1F4E3D;
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+    border: 5px solid #2E2E2E;
+    margin-bottom: 32px;
+}
+header img {
+    height: 100%;
+    width: 100%;
+    background-color: #F5F1E8;
+}
+nav {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+nav a {
+    height: 100%;
+    width: 100%;
+    text-decoration: none;
+    color: #E0A526;
+    font-size: 32px;
+    text-align: center;
+    align-content: center;
+
+}
+nav a:hover {
+    background-color: #183b2e;
+}
+nav a:active {
+    background-color: #143126;
+}
+
+/* ----------------------------------------- MAIN CSS --------------------------------------------- */
+
+/* ---HERO--- */
+
+#hero {
+    display: grid;
+    width: 100%;
+    border: 5px solid #2E2E2E;
+    margin-bottom: 32px;
+}
+#hero img {
+    height: 100%;
+    width: 100%;
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+    object-fit: cover;
+}
+#hero-text {
+    z-index: 1;
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+    text-align: center;
+    align-self: center;
+}
+#hero-text h1 {
+    font-size: 62px;
+    margin: 0;
+}
+#hero-text p {
+    font-size: 28px;
+}
+
+/* ---WHY-I-STARTED-SECTION--- */
+
+#why-i-started {
+    border: 5px solid #2E2E2E;
+    padding: 12px 64px;
+    margin: 0 auto 32px;
+}
+#why-i-started h2 {
+    text-align: center;
+    font-size: 42px;
+}
+
+/* ---CARDS-SECTION--- */
+#card-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    column-gap: 32px;
+    row-gap: 32px;
+    margin-bottom: 32px;
+}
+#image-card, #start-early, .card {
+    border: 5px solid #2E2E2E;
+}
+#image-card {
+    width: 100%;
+    height: 100%;
+}
+#image-card img {
+    width: 100%;
+    height: 100%;
+}
+#start-early, .card {
+    padding: 12px 64px;
+}
+#start-early h2, .card h3 {
+    text-align: center;
+}
+#start-early h2 {
+    font-size: 34px;
+}
+.card {
+    align-content: center;
+}
+.card h3 {
+    font-size: 30px;
+    margin-bottom: 64px;
+}
+.card form {
+    justify-self: center;
+    width: 100%;
+}
+.card button {
+    font-family: "Lato", sans-serif;
+    font-size: 32px;
+    background-color: #E0A526;
+    border: solid 2px #2E2E2E;
+    border-radius: 50px;
+    padding: 20px 20px;
+    width: 100%;
+}
+.card button:hover {
+    background-color:#ca8b01;
+    cursor: pointer;
+}
+.card button:active {
+    background-color: #ae7802;
+    color: black;
+}
+
+/* ---QUICK-NOTE-SECTION--- */
+
+#quick-note {
+    border: 5px solid #2E2E2E;
+    padding: 12px 64px;
+    margin-bottom: 32px;
+}
+#quick-note h2, #quick-note p {
+    text-align: center;
+}
+#quick-note h2 {
+    font-size: 32px;
+}
+
+/* ------------------------------------------ FOOTER CSS --------------------------------------- */
+
+footer {
+    border: 5px solid #2E2E2E;
+    background-color: #1F4E3D;
+    text-align: center;
+}
+footer a {
+    text-decoration: none;
+    color: #E0A526;
+}
+footer a:hover {
+    color: #ce9a29;
+    text-decoration: underline;
+}
+footer a:active {
+    color: #F5F1E8;
+}
+footer p {
+    display: inline-block;
+    color: #F5F1E8;
+}
