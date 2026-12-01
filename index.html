@@ -9,11 +9,14 @@
     <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
     <!--The CSS name for Poppins is just "Poppins". For Lato is it "Lato"-->
     <link rel="icon" type="image/x-icon" href="images/favicon.png">
+    <link rel="stylesheet" href="styles/style.css">
     <title>Money Made Simple</title>
 </head>
 <body>
     <header>
-        <img src="images/logo.png" alt="logo">
+        <a href="index.html" target="_blank">
+            <img src="images/logo.png" alt="logo">
+        </a>
         <nav>
             <a href="index.html" target="_blank">Home</a>
             <a href="budgeting.html" target="_blank">Budgeting Basics</a>
@@ -24,8 +27,10 @@
     <main>
         <section id="hero">
             <img src="images/home-hero.png" alt="stack of coins getting taller from left to right">
-            <h1>Money Made Simple</h1>
-            <p>Money tips for college students, without the boring finance talk.</p>
+            <div id="hero-text">
+                <h1>Money Made Simple</h1>
+                <p>Money tips for college students, without the boring finance talk.</p>
+            </div>
         </section>
 
         <section id="why-i-started">
@@ -36,35 +41,37 @@
                 everything I wish someone had told me when I started.</p>
         </section>
 
-        <section id="image-card">
-            <img src="images/home-compound.png" alt="Line chart comparing $100 a month invested starting at age 20 versus age 30">
-        </section>
+        <section id="card-section">
+            <section id="image-card">
+                <img src="images/home-compound.png" alt="Line chart comparing $100 a month invested starting at age 20 versus age 30">
+            </section>
 
-        <section id="start-early">
-            <h2>Start Early, Even With a Little</h2>
-            <p>You don't need a ton of money to start. What you really need is time. When you invest, your money makes money, 
-                and then that money starts making money too. That's called compound growth, and the earlier you start, the 
-                better it works.
-                Here's an example. Two people each put in $100 a month and earn about 7% a year until they're 65. One starts 
-                at 20 and ends up with around $379,000. The other waits until 30 and ends up with around $180,000. The first 
-                person only put in $12,000 more, but ended up with about twice as much. Real returns go up and down every year, 
-                so this is just an example. Still, the point is pretty clear. Start early.</p>
-        </section>
+            <section id="start-early">
+                <h2>Start Early, Even With a Little</h2>
+                <p>You don't need a ton of money to start. What you really need is time. When you invest, your money makes money, 
+                    and then that money starts making money too. That's called compound growth, and the earlier you start, the 
+                    better it works.</p>
+                <p>Here's an example. Two people each put in $100 a month and earn about 7% a year until they're 65. One starts 
+                    at 20 and ends up with around $379,000. The other waits until 30 and ends up with around $180,000. The first 
+                    person only put in $12,000 more, but ended up with about twice as much. Real returns go up and down every year, 
+                    so this is just an example. Still, the point is pretty clear. Start early.</p>
+            </section>
 
-        <section class="card">
-            <h3>Budgeting Basics</h3>
-            <p>Learn how to make a budget on a student income, build an emergency fund, and use credit cards without getting burned.</p>
-            <form action="budgeting.html" target="_blank">
-                <button type="submit" class="button">Start Budgeting</button>
-            </form>
-        </section>
+            <section class="card">
+                <h3>Budgeting Basics</h3>
+                <p>Learn how to make a budget on a student income, build an emergency fund, and use credit cards without getting burned.</p>
+                <form action="budgeting.html" target="_blank">
+                    <button type="submit" class="button">Start Budgeting</button>
+                </form>
+            </section>
 
-        <section class="card">
-            <h3>Investing 101</h3>
-            <p>Find out what index funds are, how a Roth IRA works, and which rookie mistakes to stay away from.</p>
-            <form action="investing.html" target="_blank">
-                <button type="submit" class="button">Start Investing</button>
-            </form>
+            <section class="card">
+                <h3>Investing 101</h3>
+                <p>Find out what index funds are, how a Roth IRA works, and which rookie mistakes to stay away from.</p>
+                <form action="investing.html" target="_blank">
+                    <button type="submit" class="button">Start Investing</button>
+                </form>
+            </section>
         </section>
 
         <section id="quick-note">
